@@ -15,7 +15,7 @@ The venture is being **renamed** — Joshua and Butch Chiappinelli are choosing 
 ## What It Is (for context)
 
 - Site: **hearth-forge.com** (live on Vercel) · Repo: `renewalmateupdates/hearthforge-web` · Default branch: `master`
-- 3D printing product company, co-founded 50/50 by Joshua Bostic (web/software/business) and Butch Chiappinelli (manufacturing/CAD design — **Bambu Lab H2C**, never X1 Carbon).
+- 3D printing product company, co-founded by Joshua Bostic (web/software/business) and Butch Chiappinelli (manufacturing/CAD design — **Bambu Lab H2C**, never X1 Carbon).
 - First product: modular desk rail system for streamers/creators (rail clamps to desk edge; mic holder, camera mount, headphone hook, Stream Deck stand, cable clips).
 - Positioning (broadened June 2026): "modular systems for any space" — desk rail is the launch product, not the ceiling. Future verticals: home office, workshop, kitchen, craft rooms, van life.
 - Business model: STL files digitally + shipped physical prints + eventual file subscriptions. No LLC yet — joint LLC or DBA under Gilgamesh Enterprise LLC when revenue starts.

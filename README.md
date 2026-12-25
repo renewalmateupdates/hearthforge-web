@@ -2,7 +2,8 @@
 
 Premium 3D printing brand website with full CMS admin dashboard.
 
-**Live site:** https://raidreadylabs.com  
+**Live site:** https://raidreadylabs.com, at Vercel. Every merge to `master` puts it up there.  
+**Next host:** Netlify's free plan. It builds `master` too, at https://raidreadylabs.netlify.app. The domain moves when its two records at Namecheap do. It needs the same four settings as Vercel, with `SUPABASE_SERVICE_ROLE_KEY` marked secret.  
 **Stack:** Next.js 15 · TypeScript · Tailwind CSS · Supabase · Vercel
 
 ---
