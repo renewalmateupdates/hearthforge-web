@@ -27,7 +27,8 @@ export default function RootLayout({
     <html lang="en" className={`${spaceGrotesk.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-[family-name:var(--font-space-grotesk)]">
         {children}
-        <Analytics />
+        {/* Vercel's visit counter is a file only Vercel has. Anywhere else it is a 404 on every page. */}
+        {process.env.VERCEL ? <Analytics /> : null}
       </body>
     </html>
   )
